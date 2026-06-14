@@ -27,8 +27,8 @@ const CONTENT = {
   // === HERO SECTION ===
   hero: {
     couplePhoto: "/photos/couple.jpeg", // Replace with couple photo URL
-    line1: "A year ago, a random swipe changed my life.",
-    line2: "And somehow, it became my favorite story.",
+    line1: "I'm glad i swiped right on you (even duh i didnt actually see ur whole profile 😜)",
+    line2: "And somehow, you became my favourite thing :)",
   },
 
   // === CHAT BUBBLES (Our Beginning) ===
@@ -46,13 +46,13 @@ const CONTENT = {
 
   // === POLAROID MEMORIES ===
   polaroids: [
-    { src: "/photos/month1.jpeg", date: "Month 1", caption: "Our first coffee date ☕" },
-    { src: "/photos/month5.jpeg", date: "Month 5", caption: "That spontaneous road trip 🚗" },
-    { src: "/photos/month6.jpeg", date: "Month 6", caption: "Movie marathon night 🎬" },
-    { src: "/photos/month8.jpeg", date: "Month 8", caption: "Half a year, still smiling 💜" },
-    { src: "/photos/month10.jpeg", date: "Month 10", caption: "Adventures with you 🌟" },
-    { src: "/photos/month11.jpeg", date: "Month 11", caption: "My favorite place is with you 🌻" },
-    { src: "/photos/month12.jpeg", date: "Month 12", caption: "My favorite place is with you 🌻" },
+    { src: "/photos/month1.jpeg", date: "Month 1", caption: "The First time we met and i pulled off BUMBLE wala kaand 🫠, But the first McFlurry together was 😋" },
+    { src: "/photos/month5.jpeg", date: "Month 5", caption: "I Finally Came back after 4 Months ka VANVAAS and it felt surreal bcz everything we planned happened 🧿(BNB mai toh mazee hi aagye the 😈)" },
+    { src: "/photos/month6.jpeg", date: "Month 6", caption: "Most unexpected meetup of the yearr 😜, bc yaha meri fati padi hai ki college ka kya hoga protest ke baad aur meri bandi mere aane ki alag khushi mai thi 🫠" },
+    { src: "/photos/month8.jpeg", date: "Month 8", caption: "yayaya we finally celebrated the new year's together after so many cancelled plans but but it was a wonderful year with youuu 😙🥰" },
+    { src: "/photos/month10.jpeg", date: "Month 10", caption: "I never expected my surprise could actually work out bcz of itni saari BT ho gyi thi but i glad i made it for your birthdayyy 🥳🍾, although tera reaction wass...🙂" },
+    { src: "/photos/month11.jpeg", date: "Month 11", caption: "This Trip was something we were planning  for so long and itni saari BT hone ke baad we were hoping ki sahi se ho jaaye and oh God it was so fcking wonderfull like i cant get those 3 days and 2 nights out of my headd 😭" },
+    { src: "/photos/month12.jpeg", date: "Month 12", caption: "Finally mera bday bhi aagya and it couldnt have been better bcz u made it soo special for me 🫂, Thank youu for the best bday surprises ever and i Love you soo fucking muchhhhh 💗"  },
   ],
 
   // === REASONS I LOVE YOU ===
@@ -318,7 +318,7 @@ const BumbleSection = ({ onMatch }) => {
             borderRadius: 12, padding: "10px 14px",
           }}>
             <p style={{ color: "#FFC629", fontSize: 13, margin: 0, fontStyle: "italic" }}>
-              💭 "What happens if you swipe right again?"
+              💭 "My greatest strength is I'm 6'1 "
             </p>
           </div>
         </div>
@@ -468,7 +468,7 @@ const ChatSection = () => {
       <div style={{ maxWidth: 400, margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: 40 }}>
           <p style={{ fontSize: 11, letterSpacing: 3, textTransform: "uppercase", color: "rgba(180,120,255,0.7)", margin: "0 0 8px" }}>Chapter One</p>
-          <h2 style={{ fontSize: 28, color: "#fff", margin: 0, fontFamily: "Georgia, serif", fontStyle: "italic" }}>Where it all began</h2>
+          <h2 style={{ fontSize: 28, color: "#fff", margin: 0, fontFamily: "Georgia, serif", fontStyle: "italic" }}>How it all began</h2>
           <p style={{ color: "rgba(255,255,255,0.5)", fontSize: 14, marginTop: 8 }}>The first conversation that changed everything</p>
         </div>
 
@@ -522,11 +522,6 @@ const ChatSection = () => {
           </div>
         </div>
 
-        <div style={{ textAlign: "center", marginTop: 24 }}>
-          <p style={{ color: "rgba(255,255,255,0.3)", fontSize: 12, fontStyle: "italic" }}>
-            Replace these with your actual first messages 💌
-          </p>
-        </div>
       </div>
     </section>
   );
@@ -583,7 +578,7 @@ const PhotoSection = () => {
       <div style={{ maxWidth: 400, margin: "0 auto", position: "relative", zIndex: 2 }}>
         <div style={{ textAlign: "center", marginBottom: 40 }}>
           <p style={{ fontSize: 11, letterSpacing: 3, textTransform: "uppercase", color: "rgba(180,120,255,0.7)", margin: "0 0 8px" }}>Our Memories</p>
-          <h2 style={{ fontSize: 28, color: "#fff", margin: 0, fontFamily: "Georgia, serif", fontStyle: "italic" }}>Moments in time</h2>
+          <h2 style={{ fontSize: 28, color: "#fff", margin: 0, fontFamily: "Georgia, serif", fontStyle: "italic" }}>A Glimpse of those 12 Months</h2>
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 20, justifyContent: "center" }}>
           {CONTENT.polaroids.map((p, i) => (
@@ -608,7 +603,7 @@ const ReasonsSection = () => {
       <FloatingParticles count={6} />
       <div style={{ maxWidth: 400, margin: "0 auto", position: "relative", zIndex: 2 }}>
         <div style={{ textAlign: "center", marginBottom: 40 }}>
-          <p style={{ fontSize: 11, letterSpacing: 3, textTransform: "uppercase", color: "rgba(180,120,255,0.7)", margin: "0 0 8px" }}>From the heart</p>
+          <p style={{ fontSize: 11, letterSpacing: 3, textTransform: "uppercase", color: "rgba(180,120,255,0.7)", margin: "0 0 8px" }}>since you've asked me so many times</p>
           <h2 style={{ fontSize: 28, color: "#fff", margin: 0, fontFamily: "Georgia, serif", fontStyle: "italic" }}>Why I love you</h2>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
@@ -645,122 +640,6 @@ const ReasonsSection = () => {
               </div>
             );
           })}
-        </div>
-      </div>
-    </section>
-  );
-};
-
-// ============================================================
-// SECTION 7 — VOICE MESSAGE
-// ============================================================
-const AudioSection = () => {
-  const [playing, setPlaying] = useState(false);
-  const [progress, setProgress] = useState(0);
-  const [ref, inView] = useInView(0.3);
-  const audioRef = useRef(null);
-  const intervalRef = useRef(null);
-
-  const togglePlay = () => {
-    if (!CONTENT.audio.audioSrc) {
-      setPlaying(!playing);
-      if (!playing) {
-        intervalRef.current = setInterval(() => {
-          setProgress(p => { if (p >= 100) { clearInterval(intervalRef.current); setPlaying(false); return 0; } return p + 0.5; });
-        }, 50);
-      } else {
-        clearInterval(intervalRef.current);
-      }
-      return;
-    }
-    if (audioRef.current) {
-      if (playing) audioRef.current.pause();
-      else audioRef.current.play();
-      setPlaying(!playing);
-    }
-  };
-
-  const bars = Array.from({ length: 28 }, (_, i) => ({
-    height: playing ? (20 + Math.random() * 20) : (4 + Math.sin(i * 0.8) * 12),
-    delay: i * 0.04,
-  }));
-
-  return (
-    <section ref={ref} style={{
-      minHeight: "60vh", padding: "60px 20px",
-      background: "linear-gradient(180deg, #2d1b4e 0%, #1e0f2e 100%)",
-      display: "flex", alignItems: "center",
-    }}>
-      {CONTENT.audio.audioSrc && (
-        <audio ref={audioRef} src={CONTENT.audio.audioSrc}
-          onTimeUpdate={() => audioRef.current && setProgress((audioRef.current.currentTime / audioRef.current.duration) * 100)}
-          onEnded={() => setPlaying(false)} />
-      )}
-      <div style={{ maxWidth: 400, margin: "0 auto", width: "100%", textAlign: "center" }}>
-        <div style={{
-          opacity: inView ? 1 : 0, transform: inView ? "none" : "translateY(30px)",
-          transition: "all 0.8s ease",
-        }}>
-          <span style={{ fontSize: 40, display: "block", marginBottom: 16 }}>🎙️</span>
-          <h2 style={{ fontSize: 26, color: "#fff", fontFamily: "Georgia, serif", fontStyle: "italic", margin: "0 0 8px" }}>
-            {CONTENT.audio.title}
-          </h2>
-          <p style={{ color: "rgba(255,255,255,0.5)", fontSize: 14, margin: "0 0 36px" }}>
-            {CONTENT.audio.subtitle}
-          </p>
-
-          {/* Audio player */}
-          <div style={{
-            background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.1)",
-            borderRadius: 24, padding: 24, backdropFilter: "blur(20px)",
-            boxShadow: playing ? "0 0 40px rgba(168,85,247,0.3)" : "none",
-            transition: "box-shadow 0.5s ease",
-          }}>
-            {/* Waveform */}
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 3, height: 48, marginBottom: 20 }}>
-              {bars.map((bar, i) => (
-                <div key={i} style={{
-                  width: 3, borderRadius: 2,
-                  background: i < (bars.length * progress / 100)
-                    ? "linear-gradient(180deg, #a855f7, #ec4899)"
-                    : "rgba(255,255,255,0.2)",
-                  transition: "height 0.15s ease",
-                  animation: playing ? `waveBar ${0.4 + (i % 5) * 0.1}s ease-in-out ${bar.delay}s infinite alternate` : "none",
-                  height: playing ? undefined : `${bar.height}px`,
-                }} />
-              ))}
-            </div>
-
-            {/* Progress bar */}
-            <div style={{
-              height: 3, background: "rgba(255,255,255,0.1)", borderRadius: 2,
-              overflow: "hidden", marginBottom: 20,
-            }}>
-              <div style={{
-                height: "100%", width: `${progress}%`,
-                background: "linear-gradient(90deg, #a855f7, #ec4899)",
-                transition: "width 0.1s linear",
-              }} />
-            </div>
-
-            {/* Play button */}
-            <button onClick={togglePlay} style={{
-              width: 64, height: 64, borderRadius: "50%",
-              background: playing
-                ? "linear-gradient(135deg, #ec4899, #a855f7)"
-                : "linear-gradient(135deg, #a855f7, #ec4899)",
-              border: "none", cursor: "pointer", fontSize: 24,
-              display: "flex", alignItems: "center", justifyContent: "center",
-              margin: "0 auto",
-              boxShadow: playing
-                ? "0 0 30px rgba(168,85,247,0.6)"
-                : "0 8px 24px rgba(168,85,247,0.4)",
-              transition: "all 0.3s ease",
-              color: "#fff",
-            }}>
-              {playing ? "⏸" : "▶"}
-            </button>
-          </div>
         </div>
       </div>
     </section>
@@ -926,7 +805,6 @@ export default function AnniversaryApp() {
           <ChatSection />
           <PhotoSection />
           <ReasonsSection />
-          <AudioSection />
           <FinaleSection />
         </div>
       )}
