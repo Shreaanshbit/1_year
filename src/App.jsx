@@ -57,14 +57,13 @@ const CONTENT = {
 
   // === REASONS I LOVE YOU ===
   reasons: [
-    { title: "Your laugh", text: "The way you laugh at your own jokes before you even finish them." },
-    { title: "Your kindness", text: "You notice the little things nobody else does." },
-    { title: "Your strength", text: "You face hard days with such quiet grace." },
-    { title: "Your silly side", text: "The voices you do when you're reading to me." },
-    { title: "Your honesty", text: "You always tell me what I need to hear, not just what I want." },
-    { title: "Your warmth", text: "Every room feels warmer when you're in it." },
-    { title: "Your curiosity", text: "You make me want to learn and explore everything." },
-    { title: "Just you", text: "There is no one else in this world quite like you." },
+    { title: "Your eyes", text: "They are the most beautiful eyes I've ever seen so i just keep staring at them ( and ur boobs :) )" },
+    { title: "Your lips", text: "i waited so long just to get a taste of those juicy lips and damnn i cant have enough of them 😋" },
+    { title: "Your Bak Bak", text: "My favourite timepass since day one , mann krta hai bas sunta hii jaauu tumheee :) " },
+    { title: "Your Gussa", text: "The way you keep telling me the same thing again and again and each time ur gussa meter rises" },
+    { title: "Your Support", text: "I love it how u support me in everything and are always there for me whatever is the situation." },
+    { title: "Your Love", text: "There's nothing in this world that can compete with the love u give me and i am never letting it go :)" },
+    { title: "Just you", text: "You're a uinique peice and you're all mine :)" },
   ],
 
   // === AUDIO MESSAGE ===
@@ -486,12 +485,17 @@ const ChatSection = () => {
             <div style={{
               width: 40, height: 40, borderRadius: "50%",
               background: "linear-gradient(135deg, #9b59b6, #c471ed)",
-              display: "flex", alignItems: "center", justifyContent: "center", fontSize: 20,
-            }}>🌻</div>
-            <div>
-              <p style={{ color: "#fff", fontWeight: 600, margin: 0, fontSize: 15 }}>{CONTENT.bumble.name}</p>
-              <p style={{ color: "#FFC629", fontSize: 12, margin: 0 }}>bumble match 🐝</p>
-            </div>
+            display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden",
+          }}>
+            {CONTENT.bumble.profileImage ? (
+              <img src={CONTENT.bumble.profileImage} alt="Profile" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+            ) : (
+              <span style={{ fontSize: 20 }}>🌻</span>
+            )}
+          </div>
+          <div>
+            <p style={{ color: "#fff", fontWeight: 600, margin: 0, fontSize: 15 }}>{CONTENT.bumble.name}</p>
+          </div>
           </div>
 
           {/* Messages */}
@@ -626,7 +630,7 @@ const ReasonsSection = () => {
               }}>
                 <div style={{ display: "flex", alignItems: "flex-start", gap: 12 }}>
                   <span style={{ fontSize: 20, flexShrink: 0 }}>
-                    {["🌻", "💜", "✨", "🌸", "💫", "🌟", "🎵", "❤️"][i % 8]}
+                    {["👁️", "🫦", "🤐", "💢", "🫂", "💌", "💫"][i % 8]}
                   </span>
                   <div>
                     <p style={{ fontSize: 15, fontWeight: 700, color: "#e2b8ff", margin: "0 0 4px", fontFamily: "Georgia, serif" }}>
