@@ -75,9 +75,9 @@ const CONTENT = {
 
   // === FINAL SECTION ===
   finale: {
-    closing: "Thank you for every laugh, every memory, and every day.",
-    title: "Happy One Year ❤️",
-    name: "Forever yours", // Sign off
+    closing: "Thank you for every laugh, every memory, and all the love you gave me, looking forward for another adventurous year with thodi kam ladaiya :)",
+    title: "Happy One Year sweetu ❤️🫂",
+    name: "your Chuha 🐭", // Sign off
   },
 };
 
